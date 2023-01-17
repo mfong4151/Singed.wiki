@@ -4,8 +4,7 @@ Our app is a one-page one-touch meal recommendation algorithm for groups and ind
 
 Furthermore, users can create a taste profile for a particular genre of food that they like, change it and start from scratch.
 
-
-Background and Overview
-Functionality and MVP
-Technologies and Technical Challenges
-Group Members and Work Breakdown
+* [Background and Overview](Background-and-Overview)
+* [Functionality and MVP](Functionality-and-MVP)
+* [Technologies and Technical Challenges](Technologies-and-Technical-Challenges)
+* [Group Members and Work Breakdown](Group-Members-and-Work-Breakdown)

@@ -3,5 +3,5 @@
 * Recommend individual/group restaurant experiences.
 * Create or drop personal preference profiles.
 * Swipe on food options.
-* Modify a group list, modify a group list, delete a group list.
+* Create a group list, modify a group list, delete a group list.
 * Group messaging
